@@ -1,10 +1,10 @@
 Welcome to the unity-rts wiki!
 
 ## Interfaces
-**Damageable**
+#### Damageable
 Can take damage
 
-**Killable**
+#### Killable
 Can be killed/destroyed
 
 ## Classes
