@@ -1,5 +1,5 @@
 * Creatable
     * Selectable
-        *Moveable
-            *Unit
-        *Building
+        * Moveable
+            * Unit
+        * Building
