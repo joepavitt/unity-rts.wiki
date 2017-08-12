@@ -8,3 +8,6 @@ As I add new functionality and features, I'll upload a screen recording of it he
 
 #### Building Options UI
 ![building_options_menu](https://user-images.githubusercontent.com/7125236/28846878-0096f676-7705-11e7-819c-d2bea1d8aebc.gif)
+
+#### Soldiers & Horses Prefab (with varying speeds)
+![unit_speed](https://user-images.githubusercontent.com/7125236/29094727-41b8a8da-7c86-11e7-9bb0-279170e119a7.gif)
